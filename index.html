@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Minimalist, hand-stitched vegetable-tanned leather goods by Kurohide Leather. Built for decades.">
+  <meta name="theme-color" content="#18181B">
+  <title>Kurohide Leather — Built for Decades</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { obsidian: '#18181B', 'obsidian-light': '#202024', 'obsidian-dark': '#111113', copper: '#B4693E', 'copper-hover': '#C87849', bone: '#E7E2D8', 'bone-muted': '#A6A096' },
+      fontFamily: { serif: ['Cormorant Garamond', 'Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'] }
+    } } };
+  </script>
+  <style>
+    body { background:#18181B; color:#E7E2D8; font-family:Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased }
+    .stone-texture { background-image:radial-gradient(rgba(231,226,216,.03) 1px,transparent 0); background-size:24px 24px }
+    .fade-in-section { opacity:0; transform:translateY(20px); transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1) }
+    .fade-in-section.is-visible { opacity:1; transform:translateY(0) }
+    .nav-link { position:relative }
+    .nav-link:after { content:''; position:absolute; width:0; height:1px; bottom:-4px; left:0; background:#B4693E; transition:width .3s ease }
+    .nav-link:hover:after { width:100% }
+    .modal-backdrop { opacity:0; pointer-events:none; transition:opacity .3s ease }
+    .modal-backdrop.active { opacity:1; pointer-events:auto }
+    .modal-content { transform:translateY(16px) scale(.98); transition:transform .35s cubic-bezier(.16,1,.3,1) }
+    .modal-backdrop.active .modal-content { transform:translateY(0) scale(1) }
+    @media (prefers-reduced-motion: reduce) { *,*:before,*:after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important } .fade-in-section { opacity:1; transform:none } }
+  </style>
+</head>
+<body class="bg-obsidian text-bone selection:bg-copper selection:text-obsidian overflow-x-hidden">
+  <header class="fixed top-0 inset-x-0 z-40 border-b border-bone/10 bg-obsidian/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3.5 group" aria-label="Kurohide Leather home">
+        <span class="w-9 h-9 rounded-full border border-bone/30 flex items-center justify-center font-serif text-sm tracking-widest group-hover:border-copper group-hover:text-copper transition-colors">KH</span>
+        <span class="font-serif text-xl md:text-2xl tracking-[.22em] font-medium">KUROHIDE</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-10 text-xs tracking-[.18em] uppercase text-bone-muted" aria-label="Main navigation">
+        <a href="#collection" class="nav-link hover:text-bone">Collection</a><a href="#craft" class="nav-link hover:text-bone">Craft</a><a href="#reserve" class="nav-link hover:text-bone">Reserve</a>
+      </nav>
+      <a href="#reserve" class="px-5 py-2.5 text-[11px] uppercase tracking-[.18em] border border-copper hover:bg-copper hover:text-obsidian transition-all rounded-sm">Reserve a Piece</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden stone-texture">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_35%,rgba(180,105,62,0.09),transparent_55%)] pointer-events-none"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian-dark/50 via-transparent to-obsidian pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-20 w-full grid lg:grid-cols-12 gap-12 items-center relative z-10">
+        <div class="lg:col-span-7 space-y-8">
+          <div class="flex items-center gap-4"><span class="h-px w-10 bg-copper"></span><span class="text-[11px] uppercase tracking-[.28em] text-copper font-medium">First Batch · Individually Numbered</span></div>
+          <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] leading-[1.06] tracking-tight font-normal">Built for Decades.<br><span class="italic text-bone/90">Hand-stitched in Small Batches.</span></h1>
+          <p class="text-bone-muted text-base md:text-lg max-w-xl leading-relaxed font-light">Minimalist, vegetable-tanned leather goods shaped by hand and finished without shortcuts. Designed to develop a quiet, unmistakable patina with every year carried.</p>
+          <div class="pt-4 flex flex-wrap items-center gap-6"><a href="#collection" class="px-8 py-4 bg-copper text-obsidian text-xs uppercase tracking-[.2em] font-medium hover:bg-copper-hover transition-colors rounded-sm">Explore Collection</a><a href="#craft" class="text-xs uppercase tracking-[.2em] text-bone-muted hover:text-bone border-b border-bone/20 hover:border-copper pb-1 transition-all">Our Craft</a></div>
+        </div>
+        <div class="lg:col-span-5 relative hidden sm:block">
+          <div class="aspect-[4/5] rounded-sm overflow-hidden border border-bone/15 bg-obsidian-dark relative shadow-2xl">
+            <img src="https://placehold.co/800x1000/18181B/B4693E?text=KUROHIDE%0AFirst+Batch" alt="Kurohide handcrafted vegetable-tanned leather bifold wallet on dark stone" class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 border-t border-bone/20 pt-4 flex items-center justify-between text-[11px] uppercase tracking-[.2em] text-bone/80"><span>The Slim Bifold</span><span class="text-copper">Batch 01 / 25</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-12"><div class="h-px bg-gradient-to-r from-transparent via-copper/40 to-transparent"></div></div>
+
+    <section id="collection" class="py-24 md:py-32 px-6 md:px-12 max-w-7xl mx-auto">
+      <div class="fade-in-section flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16"><div class="space-y-4"><span class="text-[11px] uppercase tracking-[.25em] text-copper">The Collection</span><h2 class="font-serif text-4xl md:text-5xl font-normal">Three Essential Forms</h2></div><p class="text-bone-muted text-sm md:text-base max-w-md font-light leading-relaxed">Every piece is cut from full-grain vegetable-tanned hide, saddle-stitched by hand with waxed linen thread, and sealed with natural beeswax.</p></div>
+      <div id="product-grid" class="grid md:grid-cols-3 gap-8"></div>
+    </section>
+
+    <section id="craft" class="py-24 md:py-32 bg-obsidian-dark border-y border-bone/10 stone-texture">
+      <div class="max-w-7xl mx-auto px-6 md:px-12">
+        <div class="fade-in-section max-w-2xl mb-16 space-y-4"><span class="text-[11px] uppercase tracking-[.25em] text-copper">The Craft</span><h2 class="font-serif text-4xl md:text-5xl font-normal">Unrushed. Intentional. Permanent.</h2><p class="text-bone-muted text-base font-light leading-relaxed">We work in small, numbered runs. No synthetic liners, no painted plastic edges, no machine lock-stitching that unravels.</p></div>
+        <div class="grid md:grid-cols-3 gap-12 pt-8 border-t border-bone/10">
+          <article class="fade-in-section space-y-4"><span class="font-serif text-3xl text-copper/80">01</span><h3 class="font-serif text-2xl">Vegetable-Tanned Hide</h3><div class="h-px w-12 bg-copper"></div><p class="text-bone-muted text-sm leading-relaxed font-light">Tanned slowly with natural tree barks and organic tannins. Unlike chrome-tanned leather, it retains its tight fiber structure and deepens in tone with age and handling.</p></article>
+          <article class="fade-in-section space-y-4" style="transition-delay:120ms"><span class="font-serif text-3xl text-copper/80">02</span><h3 class="font-serif text-2xl">Saddle Stitching</h3><div class="h-px w-12 bg-copper"></div><p class="text-bone-muted text-sm leading-relaxed font-light">Two needles, one waxed linen thread, hand-pulled through every awl hole. Even if a single stitch wears down decades from now, the seam holds firmly in place.</p></article>
+          <article class="fade-in-section space-y-4" style="transition-delay:240ms"><span class="font-serif text-3xl text-copper/80">03</span><h3 class="font-serif text-2xl">Burnished Edges</h3><div class="h-px w-12 bg-copper"></div><p class="text-bone-muted text-sm leading-relaxed font-light">Every exposed edge is beveled, wet-sanded through multiple grits, and friction-burnished with beeswax until smooth as glass and resistant to moisture.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="py-24 md:py-32 px-6 md:px-12 max-w-4xl mx-auto">
+      <div class="fade-in-section text-center space-y-4 mb-12"><span class="text-[11px] uppercase tracking-[.25em] text-copper">First Batch Allocation</span><h2 class="font-serif text-4xl md:text-5xl font-normal">Reserve a Piece</h2><p class="text-bone-muted text-sm md:text-base max-w-lg mx-auto font-light">Select your preferred silhouette and leather finish. We will open a pre-filled reservation message directly in Facebook Messenger or WhatsApp.</p></div>
+      <div class="fade-in-section bg-obsidian-light border border-bone/15 p-8 md:p-12 rounded-sm shadow-2xl space-y-8">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="space-y-2.5"><label for="reserve-model" class="block text-[11px] uppercase tracking-[.2em] text-bone-muted">Wallet Model</label><select id="reserve-model" class="w-full bg-obsidian border border-bone/20 text-bone text-sm px-4 py-3.5 rounded-sm focus:outline-none focus:border-copper"><option>The Slim Bifold</option><option>The Minimal Cardholder</option><option>The Travel Folio</option></select></div>
+          <div class="space-y-2.5"><label for="reserve-finish" class="block text-[11px] uppercase tracking-[.2em] text-bone-muted">Leather Finish</label><select id="reserve-finish" class="w-full bg-obsidian border border-bone/20 text-bone text-sm px-4 py-3.5 rounded-sm focus:outline-none focus:border-copper"><option>Obsidian Black (Waxed)</option><option>Espresso Brown (Matte)</option><option>Aged Chestnut (Natural)</option></select></div>
+        </div>
+        <div class="space-y-2.5"><label for="reserve-initials" class="block text-[11px] uppercase tracking-[.2em] text-bone-muted">Blind-Deboss Monogram (Optional · Up to 3 letters)</label><input type="text" id="reserve-initials" maxlength="3" placeholder="e.g. K.H" class="w-full bg-obsidian border border-bone/20 text-bone text-sm px-4 py-3.5 rounded-sm focus:outline-none focus:border-copper uppercase tracking-widest placeholder:text-bone/25"></div>
+        <div class="p-4 bg-obsidian/70 border-l-2 border-copper rounded-r-sm"><span class="block text-[10px] uppercase tracking-[.2em] text-copper mb-1.5">Reservation Note Preview</span><p id="message-preview" class="text-xs md:text-sm text-bone/85 italic font-light" aria-live="polite"></p></div>
+        <div class="grid sm:grid-cols-2 gap-4 pt-2"><button id="facebook-button" type="button" class="w-full py-4 bg-copper text-obsidian text-xs uppercase tracking-[.2em] font-medium hover:bg-copper-hover rounded-sm">Message on Facebook</button><button id="whatsapp-button" type="button" class="w-full py-4 border border-bone/30 text-bone text-xs uppercase tracking-[.2em] font-medium hover:border-copper hover:text-copper rounded-sm">Message on WhatsApp</button></div>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2 text-[11px] uppercase tracking-[.18em] text-bone-muted"><a href="tel:+94702006151" class="hover:text-copper">Call: +94 70 200 6151</a><span class="hidden sm:inline text-bone/20">|</span><button id="copy-button" type="button" class="hover:text-bone underline underline-offset-4">Copy reservation note</button></div>
+        <p id="copy-feedback" class="text-xs text-copper text-center h-4 opacity-0 transition-opacity" aria-live="polite">Copied to clipboard.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-bone/10 bg-obsidian-dark py-16 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8"><a href="#top" class="flex items-center gap-3"><span class="w-8 h-8 rounded-full border border-bone/20 flex items-center justify-center font-serif text-xs tracking-widest">KH</span><span class="font-serif text-lg tracking-[.22em]">KUROHIDE LEATHER</span></a><nav class="flex flex-wrap items-center justify-center gap-6 md:gap-8 text-[11px] uppercase tracking-[.2em] text-bone-muted" aria-label="Footer navigation"><a href="#collection" class="hover:text-bone">Collection</a><a href="#craft" class="hover:text-bone">Craft</a><a href="#reserve" class="hover:text-bone">Reserve</a><a href="tel:+94702006151" class="hover:text-copper">+94 70 200 6151</a><a href="https://www.facebook.com/share/1BGME9ibvU/?mibextid=wwXIf" target="_blank" rel="noopener noreferrer" class="hover:text-copper">Facebook</a></nav><p class="text-[11px] tracking-[.15em] text-bone-muted/70">© 2026 Kurohide Leather. Built to Endure.</p></div>
+  </footer>
+
+  <div id="product-modal" class="modal-backdrop fixed inset-0 z-50 bg-obsidian-dark/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-content bg-obsidian border border-bone/20 max-w-2xl w-full rounded-sm overflow-hidden shadow-2xl relative">
+      <button id="modal-close" type="button" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-obsidian/80 border border-bone/20 hover:border-copper hover:text-copper flex items-center justify-center" aria-label="Close product details">×</button>
+      <div class="grid sm:grid-cols-2"><div class="aspect-square sm:aspect-auto bg-obsidian-dark"><img id="modal-img" src="" alt="" class="w-full h-full object-cover"></div><div class="p-8 flex flex-col justify-between space-y-6"><div class="space-y-4"><span id="modal-tag" class="text-[10px] uppercase tracking-[.25em] text-copper"></span><h2 id="modal-title" class="font-serif text-3xl"></h2><div class="h-px w-10 bg-copper"></div><p id="modal-desc" class="text-sm text-bone-muted leading-relaxed font-light"></p><ul id="modal-specs" class="text-xs text-bone/80 space-y-2 pt-2 border-t border-bone/10"></ul></div><button id="modal-reserve-btn" type="button" class="w-full py-3.5 bg-copper text-obsidian text-xs uppercase tracking-[.2em] font-medium hover:bg-copper-hover rounded-sm">Reserve This Piece</button></div></div>
+    </div>
+  </div>
+
+  <script>
+    const products = [
+      { id:'slim-bifold', name:'The Slim Bifold', tag:'Signature Carry · Batch 01', price:'LKR 12,500', shortDesc:'Balanced everyday geometry. Holds 6–8 cards and flat currency without pocket bulk.', fullDesc:'Engineered to strip away unnecessary leather layers. Cut from 1.6mm full-grain vegetable-tanned hide with hand-skived pocket edges and waxed linen saddle stitching.', specs:['4 card slots + 2 hidden interior pockets','Full-length bill compartment','Hand-burnished beeswax edges','Dimensions: 108mm × 88mm (folded)'], image:'https://placehold.co/800x800/18181B/E7E2D8?text=The+Slim+Bifold' },
+      { id:'minimal-cardholder', name:'The Minimal Cardholder', tag:'Essential Pocket · Batch 01', price:'LKR 7,500', shortDesc:'Three deliberate pockets for the cards and folded notes you actually reach for.', fullDesc:'A quiet, razor-thin companion for front-pocket carry. Every seam is locked with twin-needle saddle stitching and finished with a subtle blind-debossed monogram.', specs:['2 angled quick-access card slots','Central pocket for folded notes','Natural vegetable-tanned patina','Dimensions: 100mm × 72mm'], image:'https://placehold.co/800x800/202024/E7E2D8?text=The+Cardholder' },
+      { id:'travel-folio', name:'The Travel Folio', tag:'Long-Haul Companion · Batch 01', price:'LKR 18,500', shortDesc:'Built for passports, boarding passes, and notes across long journeys.', fullDesc:'Structured with generous grain stability so your travel documents stay flat and protected. Ages beautifully with airport stamps, coat pockets, and decades of miles.', specs:['Dedicated passport & boarding pass sleeve','4 travel card slots + pen loop','Heavyweight 2.0mm outer shell','Dimensions: 145mm × 105mm'], image:'https://placehold.co/800x800/111113/E7E2D8?text=The+Travel+Folio' }
+    ];
+    const grid = document.getElementById('product-grid');
+    const modal = document.getElementById('product-modal');
+    const modelEl = document.getElementById('reserve-model');
+    const finishEl = document.getElementById('reserve-finish');
+    const initialsEl = document.getElementById('reserve-initials');
+    const previewEl = document.getElementById('message-preview');
+    let lastFocusedElement;
+
+    products.forEach((product, index) => {
+      const card = document.createElement('article');
+      card.className = 'fade-in-section group bg-obsidian-light border border-bone/10 rounded-sm overflow-hidden hover:border-copper/50 transition-all duration-500 flex flex-col';
+      card.style.transitionDelay = `${index * 100}ms`;
+      card.innerHTML = `<button type="button" data-action="details" class="aspect-square overflow-hidden bg-obsidian-dark relative text-left" aria-label="View ${product.name} details"><img src="${product.image}" alt="${product.name}" loading="lazy" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-700"><span class="sr-only">Open product details</span></button><div class="p-7 flex flex-col flex-grow justify-between space-y-6"><div class="space-y-3"><div class="flex items-center justify-between text-[10px] uppercase tracking-[.2em] text-copper"><span>${product.tag.split('·')[0].trim()}</span><span class="text-bone-muted">${product.price}</span></div><h3 class="font-serif text-2xl group-hover:text-copper transition-colors">${product.name}</h3><p class="text-bone-muted text-sm font-light leading-relaxed">${product.shortDesc}</p></div><div class="pt-4 border-t border-bone/10 flex items-center justify-between"><button type="button" data-action="details" class="text-[11px] uppercase tracking-[.18em] hover:text-copper">View Details →</button><button type="button" data-action="reserve" class="text-[11px] uppercase tracking-[.18em] text-copper hover:text-bone">Reserve</button></div></div>`;
+      card.querySelectorAll('[data-action="details"]').forEach(button => button.addEventListener('click', () => openProductModal(product)));
+      card.querySelector('[data-action="reserve"]').addEventListener('click', () => preselectAndScroll(product.name));
+      grid.appendChild(card);
+    });
+
+    function openProductModal(product) {
+      lastFocusedElement = document.activeElement;
+      document.getElementById('modal-img').src = product.image;
+      document.getElementById('modal-img').alt = product.name;
+      document.getElementById('modal-tag').textContent = `${product.tag} · ${product.price}`;
+      document.getElementById('modal-title').textContent = product.name;
+      document.getElementById('modal-desc').textContent = product.fullDesc;
+      const specs = document.getElementById('modal-specs');
+      specs.replaceChildren(...product.specs.map(spec => { const li = document.createElement('li'); li.textContent = `• ${spec}`; return li; }));
+      document.getElementById('modal-reserve-btn').onclick = () => { closeProductModal(); preselectAndScroll(product.name); };
+      modal.classList.add('active');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('modal-close').focus();
+    }
+    function closeProductModal() {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocusedElement) lastFocusedElement.focus();
+    }
+    function preselectAndScroll(modelName) {
+      modelEl.value = modelName;
+      updateMessagePreview();
+      document.getElementById('reserve').scrollIntoView({ behavior:'smooth' });
+    }
+    function buildMessageText() {
+      const initials = initialsEl.value.trim().toUpperCase();
+      return `Hello Kurohide Leather, I would like to reserve a piece from Batch 01:\n• Model: ${modelEl.value}\n• Finish: ${finishEl.value}${initials ? `\n• Monogram: ${initials}` : ''}`;
+    }
+    function updateMessagePreview() { previewEl.textContent = `“${buildMessageText().replace(/\n/g, ' ')}”`; }
+    function sendInquiry(platform) {
+      const encoded = encodeURIComponent(buildMessageText());
+      const url = platform === 'whatsapp' ? `https://wa.me/94702006151?text=${encoded}` : 'https://www.facebook.com/share/1BGME9ibvU/?mibextid=wwXIf';
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+    modelEl.addEventListener('change', updateMessagePreview);
+    finishEl.addEventListener('change', updateMessagePreview);
+    initialsEl.addEventListener('input', updateMessagePreview);
+    document.getElementById('facebook-button').addEventListener('click', () => sendInquiry('facebook'));
+    document.getElementById('whatsapp-button').addEventListener('click', () => sendInquiry('whatsapp'));
+    document.getElementById('modal-close').addEventListener('click', closeProductModal);
+    document.getElementById('copy-button').addEventListener('click', async () => {
+      const feedback = document.getElementById('copy-feedback');
+      try {
+        await navigator.clipboard.writeText(buildMessageText());
+        feedback.textContent = 'Copied to clipboard.';
+      } catch (error) {
+        feedback.textContent = 'Could not copy. Please select and copy the note above.';
+        console.error('Copy failed', error);
+      }
+      feedback.style.opacity = '1';
+      window.setTimeout(() => { feedback.style.opacity = '0'; }, 2500);
+    });
+    modal.addEventListener('click', event => { if (event.target === modal) closeProductModal(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal.classList.contains('active')) closeProductModal(); });
+    updateMessagePreview();
+
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      }), { threshold:0.12 });
+      document.querySelectorAll('.fade-in-section').forEach(section => observer.observe(section));
+    } else {
+      document.querySelectorAll('.fade-in-section').forEach(section => section.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
